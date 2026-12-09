@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wobble 晃晃 · Privacy Policy / 隐私政策</title>
+<style>
+  :root {
+    --bg-top: #EEF4FB;
+    --bg-bottom: #F5F8FC;
+    --card: #FFFFFF;
+    --ink: #0E2439;
+    --ink-2: #52657A;
+    --line: #DFE9F2;
+    --teal: #0D9488;
+    --sky: #0284C7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    color: var(--ink);
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 32px 18px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+  }
+  .brand { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+  .brand span { color: var(--teal); }
+  nav { display: flex; gap: 10px; align-items: center; }
+  nav a, .lang-btn {
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    color: var(--ink-2); background: var(--card); border: 1px solid var(--line);
+    padding: 6px 12px; border-radius: 99px; cursor: pointer;
+  }
+  nav a:hover, .lang-btn:hover { color: var(--ink); border-color: var(--teal); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+    padding: 28px 26px; box-shadow: 0 10px 28px rgba(14, 36, 57, 0.05);
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 700; color: var(--teal);
+    background: rgba(13, 148, 136, 0.1); padding: 5px 11px; border-radius: 99px;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+  .meta { font-size: 13px; color: var(--ink-2); margin-bottom: 22px; }
+  h2 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
+  p, li { font-size: 14.5px; color: var(--ink-2); margin-bottom: 10px; }
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  .highlight {
+    background: #F0F9F8; border: 1px solid rgba(13,148,136,0.22);
+    border-radius: 14px; padding: 14px 16px; margin: 14px 0 18px;
+    color: var(--ink); font-size: 14px; font-weight: 600;
+  }
+  footer { text-align: center; margin-top: 28px; font-size: 12.5px; color: var(--ink-2); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Wobble <span>晃晃</span></div>
+    <nav>
+      <a href="./support.html">Support / 支援</a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">繁體 / EN</button>
+    </nav>
+  </header>
+
+  <main class="card" id="zh">
+    <div class="badge">● 100% 纯本机处理 · 零数据收集</div>
+    <h1>隐私政策（Privacy Policy）</h1>
+    <div class="meta">生效日期：2026 年 12 月 9 日 · 适用应用：Wobble 晃晃（iOS）</div>
+
+    <div class="highlight">
+      简而言之：「晃晃」没有任何云端服务器、没有账号体系、不集成任何第三方统计或广告 SDK。你的 Apple 健康数据与步态记录完全保存在你的 iPhone 本地，我们从未收集、上传、共享或出售你的任何个人数据。
+    </div>
+
+    <h2>1. 我们访问哪些数据及用途</h2>
+    <ul>
+      <li><strong>Apple 健康（HealthKit）只读数据</strong>：在你明确授权后，本应用仅在本地读取你的步行移动性指标（步行不对称性、步幅、步行速度、双脚支撑时间、步行稳定性，以及可选的身高与出生年份用于计算步幅身高比和趣味步态活力年龄）。</li>
+      <li><strong>运动与健身传感器（CoreMotion）</strong>：仅当你主动开启「纠偏练走」1–2 分钟裤兜实测时，本应用才临时使用本机计步器与加速度计估算步频与左右节奏。</li>
+    </ul>
+
+    <h2>2. 数据存储与共享</h2>
+    <ul>
+      <li>所有数据分析、趋势计算、自定义异常日备注与纠偏打卡记录均严格保存在你的设备本地（包括用于桌面/锁屏小组件同步的本地 App Group 容器）。</li>
+      <li>我们<strong>不会</strong>将你的任何 Apple 健康数据用于广告、数据经纪、营销分析或第三方共享，严格遵守 Apple HealthKit 审核规范。</li>
+      <li>卸载本应用即可永久清除所有本应用保存的本地备注与打卡记录，不会影响 Apple 健康中的原始记录。</li>
+    </ul>
+
+    <h2>3. 应用内购买（In-App Purchases）</h2>
+    <p>「晃晃 Pro」一次性永久买断由 Apple StoreKit 安全处理。我们无法获取你的银行卡或支付账单信息，仅通过 Apple 系统接口验证你是否拥有解锁权益。</p>
+
+    <h2>4. 非医疗免责声明</h2>
+    <p>「晃晃」仅用于个人日常步行趋势可视化与健康科普参考，不属于医疗器械，不提供医疗诊断、预防或治疗建议。如存在身体不适或步态异常困扰，请咨询专业医师或物理治疗师。</p>
+
+    <h2>5. 联系我们</h2>
+    <p>如对本隐私政策有任何疑问，请通过支持页面或邮件联系我们：<a href="mailto:elegantliar@126.com">elegantliar@126.com</a>。</p>
+  </main>
+
+  <main class="card hidden" id="zh-Hant">
+    <div class="badge">● 100% 本機處理 · 零資料收集</div>
+    <h1>隱私權政策（Privacy Policy）</h1>
+    <div class="meta">生效日期：2026 年 12 月 9 日 · 適用應用程式：Wobble 晃晃（iOS）</div>
+
+    <div class="highlight">
+      簡而言之：「晃晃」沒有任何雲端伺服器、沒有帳號系統、不整合任何第三方統計或廣告 SDK。你的 Apple 健康資料與步態記錄完全儲存在你的 iPhone 本機，我們從未收集、上傳、共享或出售你的任何個人資料。
+    </div>
+
+    <h2>1. 我們讀取哪些資料及用途</h2>
+    <ul>
+      <li><strong>Apple 健康（HealthKit）唯讀資料</strong>：在你明確授權後，本應用程式僅在本機讀取你的步行移動性指標（步行不對稱性、步幅、步行速度、雙腳支撐時間、步行穩定性，以及可選身高與出生年份，用於計算步幅身高比與趣味步態活力年齡）。</li>
+      <li><strong>動作與健身感測器（CoreMotion）</strong>：僅當你主動開啟「校正練走」1–2 分鐘口袋實測時，本應用程式才暫時使用本機計步器與加速度計估算步頻與左右節奏。</li>
+    </ul>
+
+    <h2>2. 本機儲存與零第三方共享</h2>
+    <ul>
+      <li>所有資料分析、趨勢計算、自訂異常日備註與練走打卡記錄均嚴格儲存在你的裝置本機（包含用於主畫面／鎖定畫面小工具同步的本機 App Group 容器）。</li>
+      <li>我們<strong>不會</strong>將你的任何 Apple 健康資料用於廣告、資料經紀、行銷分析或第三方共享，嚴格遵守 Apple HealthKit 審核規範。</li>
+      <li>刪除本應用程式即可永久清除所有本應用程式儲存的本機備註與打卡記錄，不會影響 Apple 健康中的原始記錄。</li>
+    </ul>
+
+    <h2>3. App 內購買（In-App Purchases）</h2>
+    <p>「晃晃 Pro」一次性永久買斷由 Apple StoreKit 安全處理。我們無法取得你的付款資訊，僅透過 Apple 系統介面驗證解鎖權益。</p>
+
+    <h2>4. 非醫療免責聲明</h2>
+    <p>「晃晃」僅用於個人日常步行趨勢視覺化與健康參考，不屬於醫療器材，不提供醫療診斷、預防或治療建議。</p>
+
+    <h2>5. 聯絡我們</h2>
+    <p>如對本隱私權政策有任何疑問，請透過支援頁面或電子郵件聯絡我們：<a href="mailto:elegantliar@126.com">elegantliar@126.com</a>。</p>
+  </main>
+
+  <main class="card hidden" id="en">
+    <div class="badge">● 100% On-Device · Data Not Collected</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: December 9, 2026 · App: Wobble (iOS)</div>
+
+    <div class="highlight">
+      In short: Wobble has no backend servers, no user accounts, and zero third-party analytics or advertising SDKs. Your Apple Health records and gait metrics stay strictly on your iPhone. We never collect, transmit, sell, or share your personal data.
+    </div>
+
+    <h2>1. Data We Access &amp; Purpose</h2>
+    <ul>
+      <li><strong>Apple Health (HealthKit, Read-Only)</strong>: With your explicit permission, Wobble reads walking mobility metrics locally on your device—walking asymmetry, step length, walking speed, double support time, walking steadiness, and optional height/birth year for stride-to-height ratio and fun gait vitality age calculations.</li>
+      <li><strong>Motion &amp; Fitness Sensors (CoreMotion)</strong>: Used solely while you actively run a 1–2 minute Gait Coach pocket walk drill to estimate live cadence, pace, and left-right step rhythm.</li>
+    </ul>
+
+    <h2>2. Local Storage &amp; No Third-Party Sharing</h2>
+    <ul>
+      <li>All analytics, trend charts, optional anomaly notes, and coaching logs are stored exclusively on your device (including a local App Group container solely for syncing Home Screen and Lock Screen widgets).</li>
+      <li>In full compliance with Apple HealthKit Guidelines, Health data is never used for advertising, data mining, or shared with any third party.</li>
+      <li>Deleting Wobble permanently removes all notes and drill logs stored by the app without altering your original Apple Health data.</li>
+    </ul>
+
+    <h2>3. In-App Purchases</h2>
+    <p>Wobble Pro (one-time lifetime purchase) is processed entirely by Apple StoreKit. We never receive your payment details and only check local StoreKit entitlements to unlock Pro features.</p>
+
+    <h2>4. Wellness Reference Disclaimer</h2>
+    <p>Wobble visualizes personal walking trends for lifestyle reflection and wellness awareness only. It is not a medical device and does not provide medical diagnosis, prevention, or treatment advice.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have questions about this policy, please contact us at <a href="mailto:elegantliar@126.com">elegantliar@126.com</a>.</p>
+  </main>
+
+  <footer>© 2026 Wobble · All processing runs locally on your iPhone.</footer>
+</div>
+<script>
+const LANGS = ['zh', 'zh-Hant', 'en'];
+const LABELS = { 'zh': '简体中文', 'zh-Hant': '繁體中文', 'en': 'English' };
+function detectLang() {
+  const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('zh')) {
+    return (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) ? 'zh-Hant' : 'zh';
+  }
+  return 'en';
+}
+let lang = detectLang();
+function applyLang() {
+  LANGS.forEach(l => document.getElementById(l).classList.toggle('hidden', lang !== l));
+  const next = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+  document.getElementById('langToggle').textContent = LABELS[next];
+}
+function toggleLang() { lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length]; applyLang(); }
+applyLang();
+</script>
+</body>
+</html>

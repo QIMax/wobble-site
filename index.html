@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wobble 晃晃 · Gait &amp; Posture Lab for iPhone</title>
+<style>
+  :root {
+    --bg-top: #EEF4FB;
+    --bg-bottom: #F5F8FC;
+    --card: #FFFFFF;
+    --ink: #0E2439;
+    --ink-2: #52657A;
+    --line: #DFE9F2;
+    --teal: #0D9488;
+    --sky: #0284C7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "PingFang SC", sans-serif;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    color: var(--ink);
+    line-height: 1.65;
+    min-height: 100vh;
+    padding: 40px 18px 64px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 28px; flex-wrap: wrap; gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 4px 12px rgba(14,36,57,0.14); }
+  .brand span { color: var(--teal); }
+  nav { display: flex; gap: 10px; align-items: center; }
+  nav a, .lang-btn {
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    color: var(--ink-2); background: var(--card); border: 1px solid var(--line);
+    padding: 7px 14px; border-radius: 99px; cursor: pointer;
+  }
+  nav a:hover, .lang-btn:hover { color: var(--ink); border-color: var(--teal); }
+  .hero {
+    background: linear-gradient(155deg, #071625 0%, #0E2439 58%, #0B2A3E 100%);
+    color: #F4F8FC;
+    border-radius: 26px;
+    padding: 40px 32px;
+    box-shadow: 0 20px 50px rgba(14, 36, 57, 0.16);
+    margin-bottom: 20px;
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 12px; font-weight: 700; letter-spacing: 1px;
+    color: #5EEAD4; background: rgba(94, 234, 212, 0.12);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 5px 12px; border-radius: 99px; margin-bottom: 16px;
+  }
+  h1 { font-size: 32px; font-weight: 800; line-height: 1.22; letter-spacing: -0.6px; margin-bottom: 12px; }
+  .lead { font-size: 15.5px; color: rgba(226, 238, 248, 0.84); margin-bottom: 24px; max-width: 600px; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-block; background: #14B8A6; color: #062126;
+    text-decoration: none; font-weight: 700; font-size: 14.5px;
+    padding: 12px 20px; border-radius: 12px;
+  }
+  .btn-secondary {
+    display: inline-block; background: rgba(255,255,255,0.1); color: #FFFFFF;
+    border: 1px solid rgba(255,255,255,0.2);
+    text-decoration: none; font-weight: 600; font-size: 14.5px;
+    padding: 12px 20px; border-radius: 12px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 20px; box-shadow: 0 8px 22px rgba(14, 36, 57, 0.045);
+  }
+  .card h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; }
+  .card p { font-size: 13.5px; color: var(--ink-2); }
+  footer { text-align: center; margin-top: 28px; font-size: 12.5px; color: var(--ink-2); }
+  footer a { color: var(--ink-2); text-decoration: underline; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="./icon.png" alt="Wobble App Icon" />
+      <div>Wobble <span>晃晃</span></div>
+    </div>
+    <nav>
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html">Privacy</a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">繁體 / 简体</button>
+    </nav>
+  </header>
+
+  <main id="en">
+    <section class="hero">
+      <div class="pill">● NO APPLE WATCH NEEDED · 100% ON-DEVICE</div>
+      <h1>Your iPhone has been quietly grading your walk.</h1>
+      <p class="lead">Wobble turns hidden Apple Health walking asymmetry, step length, speed, double support, and steadiness into a crisp personal gait lab—complete with 50:50 RAS rhythm coaching.</p>
+      <div class="actions">
+        <a class="btn-primary" href="./support.html">Support &amp; FAQ</a>
+        <a class="btn-secondary" href="./privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3>Live Gait Assessment</h3>
+        <p>Visualize your 5 Apple Health mobility metrics with kinematic stride simulation and clear target zones.</p>
+      </div>
+      <div class="card">
+        <h3>50:50 RAS Coach</h3>
+        <p>Slip your iPhone into your pocket for a 1–2 minute alternating haptic &amp; beat drill and compare before vs. after.</p>
+      </div>
+      <div class="card">
+        <h3>One-Time Buyout</h3>
+        <p>Zero accounts, zero servers, zero subscriptions. All data stays strictly on your iPhone.</p>
+      </div>
+    </section>
+  </main>
+
+  <main id="zh-Hant" class="hidden">
+    <section class="hero">
+      <div class="pill">● 免 APPLE WATCH · 100% 本機運作</div>
+      <h1>你的 iPhone 早就悄悄幫你的走姿打分了。</h1>
+      <p class="lead">「晃晃 Wobble」將 Apple 健康裡沉睡的步行不對稱性、步幅、步速、雙腳支撐與穩定性，化為清晰直觀的個人步態檔案，並內建 50:50 RAS 節律練走。</p>
+      <div class="actions">
+        <a class="btn-primary" href="./support.html">使用說明與技術支援</a>
+        <a class="btn-secondary" href="./privacy.html">隱私權政策</a>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3>5 大體態維度評估</h3>
+        <p>透過運動學動態舞台直觀檢視你的左右對稱與步幅步速，並可對照理想步態。</p>
+      </div>
+      <div class="card">
+        <h3>RAS 節律校正練走</h3>
+        <p>手機放進褲袋走 1–2 分鐘，跟著等距震動與節拍引導，結束立刻看前後變化。</p>
+      </div>
+      <div class="card">
+        <h3>一次買斷 · 純本機隱私</h3>
+        <p>免帳號、無雲端伺服器、無自動續訂，你的健康資料絕不離開 iPhone。</p>
+      </div>
+    </section>
+  </main>
+
+  <main id="zh" class="hidden">
+    <section class="hero">
+      <div class="pill">● 免 APPLE WATCH · 100% 本机运行</div>
+      <h1>你的 iPhone 早就悄悄给你的走姿打分了。</h1>
+      <p class="lead">「晃晃 Wobble」将 Apple 健康里沉睡的步行不对称性、步幅、步速、双脚支撑与稳定性，化为清晰直观的个人步态档案，并内置 50:50 RAS 节律练走。</p>
+      <div class="actions">
+        <a class="btn-primary" href="./support.html">使用帮助与技术支持</a>
+        <a class="btn-secondary" href="./privacy.html">隐私政策</a>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3>5 大体态维度体检</h3>
+        <p>通过运动学动态舞台直观查看你的左右对称与步幅步速，并可对照理想步态。</p>
+      </div>
+      <div class="card">
+        <h3>RAS 节律纠偏练走</h3>
+        <p>手机放进裤兜走 1–2 分钟，跟着等距震动与节拍引导，练完立刻看前后变化。</p>
+      </div>
+      <div class="card">
+        <h3>一次买断 · 纯本机隐私</h3>
+        <p>无账号、无云端服务器、无自动续费，你的健康数据绝不离开 iPhone。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Wobble 晃晃 · <a href="mailto:elegantliar@126.com">elegantliar@126.com</a> · <a href="./privacy.html">Privacy</a> · <a href="./support.html">Support</a></footer>
+</div>
+<script>
+const LANGS = ['en', 'zh-Hant', 'zh'];
+const LABELS = { 'en': 'English', 'zh-Hant': '繁體中文', 'zh': '简体中文' };
+function detectLang() {
+  const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('zh')) {
+    return (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) ? 'zh-Hant' : 'zh';
+  }
+  return 'en';
+}
+let lang = detectLang();
+function applyLang() {
+  LANGS.forEach(l => document.getElementById(l).classList.toggle('hidden', lang !== l));
+  const next = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+  document.getElementById('langToggle').textContent = LABELS[next];
+}
+function toggleLang() { lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length]; applyLang(); }
+applyLang();
+</script>
+</body>
+</html>

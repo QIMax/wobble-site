@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Wobble 晃晃 · Support / 使用支持</title>
+<style>
+  :root {
+    --bg-top: #EEF4FB;
+    --bg-bottom: #F5F8FC;
+    --card: #FFFFFF;
+    --ink: #0E2439;
+    --ink-2: #52657A;
+    --line: #DFE9F2;
+    --teal: #0D9488;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    color: var(--ink);
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 32px 18px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+  }
+  .brand { font-size: 20px; font-weight: 800; }
+  .brand span { color: var(--teal); }
+  nav { display: flex; gap: 10px; }
+  nav a, .lang-btn {
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    color: var(--ink-2); background: var(--card); border: 1px solid var(--line);
+    padding: 6px 12px; border-radius: 99px; cursor: pointer;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+    padding: 26px; box-shadow: 0 10px 28px rgba(14, 36, 57, 0.05); margin-bottom: 16px;
+  }
+  h1 { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
+  h2 { font-size: 16.5px; font-weight: 700; margin: 18px 0 6px; color: var(--ink); }
+  p { font-size: 14.5px; color: var(--ink-2); margin-bottom: 10px; }
+  .cta {
+    display: inline-block; margin-top: 8px; background: var(--ink); color: #FFF;
+    text-decoration: none; font-weight: 700; font-size: 14px;
+    padding: 11px 18px; border-radius: 12px;
+  }
+  footer { text-align: center; margin-top: 24px; font-size: 12.5px; color: var(--ink-2); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Wobble <span>晃晃</span></div>
+    <nav>
+      <a href="./privacy.html">Privacy / 隱私政策</a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">繁體 / EN</button>
+    </nav>
+  </header>
+
+  <main id="zh">
+    <div class="card">
+      <h1>使用帮助与技术支持</h1>
+      <p>感谢使用「晃晃 Wobble」—— 纯本机运行的 iPhone 步态健康评估与 RAS 节律纠偏助手。</p>
+
+      <h2>Q1：为什么打开后提示步行数据不足？</h2>
+      <p>Apple 健康仅在 iPhone <strong>贴近腰臀部（例如放进裤兜）</strong>且在平地上持续平稳步行时，才会自动记录步行不对称性、步幅和双脚支撑时间。如果平时习惯把手机拿在手里或放双肩包里，建议连续 2–3 天将手机放入裤兜散步 5–10 分钟，或使用「纠偏练走」功能立即进行 1 分钟裤兜实测。</p>
+
+      <h2>Q2：必须佩戴 Apple Watch 吗？</h2>
+      <p>不需要！所有核心步态指标均由 iPhone 内置的 M 系列运动协处理器自动采集，纯 iPhone 即可完整使用。</p>
+
+      <h2>Q3：更换手机后如何恢复「晃晃 Pro」？</h2>
+      <p>登录购买时使用的同一 Apple 账号，打开「晃晃」→ 进入「实验室与设置」→ 点击升级卡片 → 点击底部的「恢复已购买项目」即可免费恢复。</p>
+
+      <h2>Q4：我的健康数据会被上传吗？</h2>
+      <p>绝对不会。所有读取与分析 100% 在你的 iPhone 本地执行，无账号、无云端服务器、无第三方统计 SDK。</p>
+
+      <h2>联系开发者</h2>
+      <p>遇到问题或有任何功能建议，欢迎发邮件联系我们，通常会在 24–48 小时内回复：</p>
+      <a class="cta" href="mailto:elegantliar@126.com?subject=Wobble%20Support">发送支持邮件（elegantliar@126.com）</a>
+    </div>
+  </main>
+
+  <main id="zh-Hant" class="hidden">
+    <div class="card">
+      <h1>使用說明與技術支援</h1>
+      <p>感謝使用「晃晃 Wobble」—— 100% 本機運作的 iPhone 步態健康評估與 RAS 節律校正助手。</p>
+
+      <h2>Q1：為什麼開啟後提示步行資料不足？</h2>
+      <p>Apple 健康僅在 iPhone <strong>貼近腰臀部（例如放進褲袋）</strong>且在平地上持續平穩步行時，才會自動記錄步行不對稱性、步幅與雙腳支撐時間。建議將手機放入褲袋散步 5–10 分鐘，或直接在「校正練走」進行 1 分鐘口袋實測。</p>
+
+      <h2>Q2：必須佩戴 Apple Watch 嗎？</h2>
+      <p>不需要！所有核心步態指標皆由 iPhone 內建感測器自動採集，純 iPhone 即可完整使用。</p>
+
+      <h2>Q3：更換手機後如何回復「晃晃 Pro」？</h2>
+      <p>登入購買時使用的同一 Apple 帳號，開啟「晃晃」→「實驗室與設定」→ 點一下升級卡片 → 點一下底部的「回復已購買項目」即可免費回復。</p>
+
+      <h2>Q4：我的健康資料會被上傳嗎？</h2>
+      <p>絕對不會。所有讀取與分析 100% 在你的 iPhone 本機執行，無帳號、無雲端伺服器、無第三方統計 SDK。</p>
+
+      <h2>聯絡開發者</h2>
+      <p>遇到問題或有任何功能建議，歡迎來信聯絡，我們通常會在 24–48 小時內回覆：</p>
+      <a class="cta" href="mailto:elegantliar@126.com?subject=Wobble%20Support">傳送支援郵件（elegantliar@126.com）</a>
+    </div>
+  </main>
+
+  <main id="en" class="hidden">
+    <div class="card">
+      <h1>Wobble Support &amp; FAQ</h1>
+      <p>Thank you for using Wobble—your 100% on-device iPhone gait profile and RAS rhythm coach.</p>
+
+      <h2>Q1: Why does Wobble say there is insufficient walking data?</h2>
+      <p>Apple Health records walking asymmetry, step length, and double support only when your iPhone is carried close to your hip (such as in a snug pants pocket) during steady walking on flat ground. Try keeping your iPhone in your pocket for a few short walks, or try a 1-minute pocket walk test in the Coach tab.</p>
+
+      <h2>Q2: Do I need an Apple Watch?</h2>
+      <p>No Apple Watch required. All five mobility metrics are captured natively by your iPhone.</p>
+
+      <h2>Q3: How do I restore Wobble Pro on a new iPhone?</h2>
+      <p>Sign in with the same Apple Account used for purchase, open Wobble → Lab &amp; Settings → tap the Pro banner → tap “Restore Previous Purchase”.</p>
+
+      <h2>Q4: Does Wobble upload my health data?</h2>
+      <p>Never. All computation stays 100% on your iPhone with zero servers and zero third-party tracking SDKs.</p>
+
+      <h2>Contact Us</h2>
+      <p>Questions, feedback, or bug reports? Reach out anytime:</p>
+      <a class="cta" href="mailto:elegantliar@126.com?subject=Wobble%20Support">Email Support (elegantliar@126.com)</a>
+    </div>
+  </main>
+
+  <footer>© 2026 Wobble · <a href="./privacy.html" style="color:inherit;">Privacy Policy</a></footer>
+</div>
+<script>
+const LANGS = ['zh', 'zh-Hant', 'en'];
+const LABELS = { 'zh': '简体中文', 'zh-Hant': '繁體中文', 'en': 'English' };
+function detectLang() {
+  const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('zh')) {
+    return (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) ? 'zh-Hant' : 'zh';
+  }
+  return 'en';
+}
+let lang = detectLang();
+function applyLang() {
+  LANGS.forEach(l => document.getElementById(l).classList.toggle('hidden', lang !== l));
+  const next = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+  document.getElementById('langToggle').textContent = LABELS[next];
+}
+function toggleLang() { lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length]; applyLang(); }
+applyLang();
+</script>
+</body>
+</html>
