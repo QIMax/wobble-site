@@ -90,7 +90,7 @@
     <nav>
       <a href="./support.html">Support</a>
       <a href="./privacy.html">Privacy</a>
-      <button class="lang-btn" id="langToggle" onclick="toggleLang()">繁體 / 简体</button>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">日本語 / 繁體</button>
     </nav>
   </header>
 
@@ -172,13 +172,40 @@
     </section>
   </main>
 
+  <main id="ja" class="hidden">
+    <section class="hero">
+      <div class="pill">● APPLE WATCH 不要 · 100% 端末内処理</div>
+      <h1>ポケットの iPhone は、あなたの歩き方を採点している。</h1>
+      <p class="lead">「Wobble」は Apple ヘルスケアに眠る歩行非対称性・歩幅・歩行速度・両脚支持時間・歩行安定性をわかりやすく可視化し、50:50 RAS リズムコーチで歩き方を整えます。</p>
+      <div class="actions">
+        <a class="btn-primary" href="./support.html">サポート＆よくある質問</a>
+        <a class="btn-secondary" href="./privacy.html">プライバシーポリシー</a>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3>5大モビリティ指標を可視化</h3>
+        <p>運動学アニメーションで左右差や歩幅・歩速を直感的に確認。理想モデルとの比較もワンタップ。</p>
+      </div>
+      <div class="card">
+        <h3>50:50 RAS 歩行コーチ</h3>
+        <p>iPhone をポケットに入れて 1〜2 分歩くだけ。均等な振動＆ビートで Before / After を即時比較。</p>
+      </div>
+      <div class="card">
+        <h3>買い切り・完全ローカル処理</h3>
+        <p>アカウント不要・サーバー不要・サブスク不要。健康データはすべて iPhone 内に留まります。</p>
+      </div>
+    </section>
+  </main>
+
   <footer>© 2026 Wobble 晃晃 · <a href="mailto:elegantliar@126.com">elegantliar@126.com</a> · <a href="./privacy.html">Privacy</a> · <a href="./support.html">Support</a></footer>
 </div>
 <script>
-const LANGS = ['en', 'zh-Hant', 'zh'];
-const LABELS = { 'en': 'English', 'zh-Hant': '繁體中文', 'zh': '简体中文' };
+const LANGS = ['en', 'ja', 'zh-Hant', 'zh'];
+const LABELS = { 'en': 'English', 'ja': '日本語', 'zh-Hant': '繁體中文', 'zh': '简体中文' };
 function detectLang() {
   const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('ja')) return 'ja';
   if (nav.startsWith('zh')) {
     return (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) ? 'zh-Hant' : 'zh';
   }

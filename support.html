@@ -131,13 +131,37 @@
     </div>
   </main>
 
+  <main id="ja" class="hidden">
+    <div class="card">
+      <h1>Wobble サポート＆よくある質問</h1>
+      <p>100% 端末内処理のiPhone歩行バランス＆RASリズムコーチアプリ「Wobble」をご利用いただきありがとうございます。</p>
+
+      <h2>Q1：起動時に歩行データが不足していると表示されるのはなぜですか？</h2>
+      <p>Apple ヘルスケアは、iPhoneが<strong>腰回り（ズボンのポケットなど）に密着</strong>した状態で平地を一定ペースで歩いたときにのみ、歩行非対称性・歩幅・両脚支持時間を記録します。ポケットに入れて2〜5分ほど歩くか、「コーチ」タブの1分間ポケット歩行テストをお試しください。</p>
+
+      <h2>Q2：Apple Watch は必要ですか？</h2>
+      <p>不要です。5つの主要歩行指標はすべてiPhone本体のモーションセンサーのみで記録されます。</p>
+
+      <h2>Q3：機種変更後に「Wobble Pro」を復元するには？</h2>
+      <p>購入時と同じApple Accountでサインインし、Wobble →「設定」タブ →「以前の購入を復元」をタップすると無料で復元できます。</p>
+
+      <h2>Q4：ヘルスケアデータは外部に送信されますか？</h2>
+      <p>いいえ。解析はすべてiPhone内で完結し、サーバー送信や外部トラッキングは一切ありません。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>ご不明点やご要望はメールにてお気軽にお問い合わせください（通常24〜48時間以内に返信します）：</p>
+      <a class="cta" href="mailto:elegantliar@126.com?subject=Wobble%20Support">サポートへメールする（elegantliar@126.com）</a>
+    </div>
+  </main>
+
   <footer>© 2026 Wobble · <a href="./privacy.html" style="color:inherit;">Privacy Policy</a></footer>
 </div>
 <script>
-const LANGS = ['zh', 'zh-Hant', 'en'];
-const LABELS = { 'zh': '简体中文', 'zh-Hant': '繁體中文', 'en': 'English' };
+const LANGS = ['zh', 'zh-Hant', 'ja', 'en'];
+const LABELS = { 'zh': '简体中文', 'zh-Hant': '繁體中文', 'ja': '日本語', 'en': 'English' };
 function detectLang() {
   const nav = (navigator.language || '').toLowerCase();
+  if (nav.startsWith('ja')) return 'ja';
   if (nav.startsWith('zh')) {
     return (nav.includes('hant') || nav.includes('tw') || nav.includes('hk') || nav.includes('mo')) ? 'zh-Hant' : 'zh';
   }
